@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paniezromain06-lab.github.io/BoutonUltime/sitemap.xml

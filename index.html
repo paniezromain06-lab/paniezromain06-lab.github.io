@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio RP par Paniouz — Applications, Jeux &amp; Outils en direct</title>
+  <meta name="description" content="Site officiel de Studio RP (Paniouz) : découvrez Le Bouton Ultime: Button Game (disponible sur Google Play), le futur Modificateur de voix en direct en appel et les autres projets en cours.">
+  <meta property="og:title" content="Studio RP — par Paniouz | Applications &amp; Jeux Indés">
+  <meta property="og:description" content="Le Bouton Ultime sur Google Play, bientôt le Modificateur de voix en direct en appel, et de nouveaux projets Android &amp; Steam en préparation.">
+  <meta property="og:image" content="assets/logo-developer.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo-developer.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page-title-key="pageTitleHome">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./" class="brand-lockup">
+        <img src="assets/logo-developer.jpg" alt="Studio RP par Paniouz" class="brand-icon">
+        <div class="brand-text">
+          <span class="brand-title" data-s18n="nav.brandTitle">Studio RP</span>
+          <span class="brand-sub" data-s18n="nav.brandSub">par Paniouz • Jeux &amp; Apps</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="#apps" data-s18n="nav.apps">Applications</a>
+        <a href="#features" data-s18n="nav.features">Le Bouton Ultime</a>
+        <a href="#world" data-s18n="nav.world">Classement</a>
+        <a href="#studio" data-s18n="nav.studio">Le Studio</a>
+        <a href="privacy.html" data-s18n="nav.privacy">Confidentialité</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-site-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-site-lang="en">EN</button>
+        </div>
+        <a href="#apps" class="btn btn-primary btn-sm" data-s18n="nav.cta">Nos Apps</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge-row">
+            <span class="pill pill-live" data-s18n="hero.pillStudio">🇫🇷 Studio indépendant français</span>
+            <span class="pill pill-soon" data-s18n="hero.pillAudio">🎙️ Bientôt : Voix en direct appel</span>
+            <span class="pill" data-s18n="hero.pillZero">✨ Apps rapides &amp; épurées</span>
+          </div>
+
+          <h1 class="hero-title" data-s18n-html="hero.titleHtml">Studio RP.<br><span class="gradient-text">Jeux, applis &amp; outils en direct.</span></h1>
+          <p class="hero-desc" data-s18n="hero.desc">Créé par Paniouz, Studio RP conçoit des jeux mobiles nerveux et des applications pratiques : retrouve notre premier jeu déjà sorti (Le Bouton Ultime), le modificateur de voix en direct en appel bientôt disponible et nos projets en préparation.</p>
+
+          <div class="hero-cta-row">
+            <a href="#apps" class="btn btn-primary" data-s18n="hero.ctaApps">🚀 Voir nos applications</a>
+            <a href="https://play.google.com/store/apps/details?id=com.studiorp.boutonultime" target="_blank" rel="noopener" class="btn btn-ghost" data-s18n="hero.ctaPlay">📲 Le Bouton Ultime (Google Play)</a>
+          </div>
+
+          <div class="metrics-strip">
+            <div class="metric-box">
+              <div class="metric-val" data-s18n="hero.mReleased">1</div>
+              <div class="metric-lbl" data-s18n="hero.mReleasedLbl">Jeu sorti (Play Store)</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val" data-s18n="hero.mVoice">🎙️</div>
+              <div class="metric-lbl" data-s18n="hero.mVoiceLbl">Voix live bientôt</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val" data-s18n="hero.mWip">🛠️</div>
+              <div class="metric-lbl" data-s18n="hero.mWipLbl">Projets en parallèle</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val" data-s18n="hero.mPlatforms">Android+PC</div>
+              <div class="metric-lbl" data-s18n="hero.mPlatformsLbl">Play Store &amp; futur Steam</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-app-head">
+            <div class="showcase-app-id">
+              <img src="assets/app-icon.jpg" alt="Le Bouton Ultime">
+              <div>
+                <div class="showcase-app-name" data-s18n="hero.featuredName">Le Bouton Ultime</div>
+                <div class="showcase-app-sub" data-s18n="hero.featuredSub">1er jeu sorti • Google Play</div>
+              </div>
+            </div>
+            <span class="pill pill-live" style="font-size:0.7rem;" data-s18n="hero.featuredVer">v2.4.0</span>
+          </div>
+
+          <div class="demo-kicker" data-s18n="hero.demoKicker">Aperçu interactif web</div>
+          <div class="demo-counter" id="demoCounter">0</div>
+
+          <div class="demo-stage">
+            <div class="demo-halo" id="demoHalo"></div>
+            <button type="button" class="demo-btn" id="demoBtn" aria-label="Le Bouton Ultime Interactive Demo">
+              <span class="demo-btn-cap">
+                <span class="demo-btn-gloss"></span>
+                <span class="demo-btn-emoji">👆</span>
+              </span>
+            </button>
+            <div class="demo-particles" id="demoParticles"></div>
+          </div>
+
+          <p class="demo-quote" id="demoQuote">👆 Essaie d'appuyer ici pour tester notre premier jeu…</p>
+
+          <div class="world-mini-bar">
+            <div class="world-mini-top">
+              <span data-s18n="hero.worldMiniLabel">Compteur mondial partagé</span>
+              <span class="world-mini-count" id="heroWorldCount">—</span>
+            </div>
+            <div style="font-size: 0.76rem; color: var(--text-muted);">
+              <span class="status-dot" id="worldMiniDot"></span>
+              <span id="worldMiniStatusText" data-s18n="hero.worldConnecting">Connexion au serveur mondial…</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-s18n="apps.kicker">Catalogue Studio RP</span>
+          <h2 class="section-title" data-s18n="apps.title">Applications, jeux &amp; projets en cours</h2>
+          <p class="section-sub" data-s18n="apps.sub">Chaque projet de Studio RP répond à une idée claire : un premier jeu déjà disponible pour se détendre, un outil audio en direct bientôt prêt et de nouveaux projets développés en parallèle.</p>
+        </div>
+
+        <div class="apps-grid">
+          <article class="app-card app-card-live">
+            <div class="app-card-top">
+              <div class="app-logo-box">
+                <img src="assets/app-icon.jpg" alt="Le Bouton Ultime: Button Game">
+              </div>
+              <span class="pill pill-live" data-s18n="apps.a1Status">🟢 Sorti • v2.4.0</span>
+            </div>
+
+            <h3 data-s18n="apps.a1Title">Le Bouton Ultime: Button Game</h3>
+            <p class="app-card-desc" data-s18n="apps.a1Desc">Notre premier jeu sorti sur Google Play ! Un jeu clicker minimaliste plein d'humour et de surprises avec un compteur mondial partagé.</p>
+
+            <ul class="app-bullets">
+              <li data-s18n="apps.a1B1">✓ 17 évolutions, 10 mini-défis, boss &amp; mode Prestige</li>
+              <li data-s18n="apps.a1B2">✓ Classement mondial par pays en temps réel</li>
+              <li data-s18n="apps.a1B3">✓ 3,6 Mo seulement • 0 pub • 0 achat intégré</li>
+            </ul>
+
+            <div class="app-meta-tags">
+              <span class="pill" data-s18n="apps.a1T1">Android</span>
+              <span class="pill" data-s18n="apps.a1T2">Tablette &amp; ChromeOS</span>
+              <span class="pill" data-s18n="apps.a1T3">FR / EN</span>
+            </div>
+
+            <div class="app-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.studiorp.boutonultime" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-s18n="apps.a1CtaPlay">📲 Google Play</a>
+              <a href="#features" class="btn btn-ghost btn-sm" data-s18n="apps.a1CtaMore">👆 Détails &amp; Monde</a>
+            </div>
+          </article>
+
+          <article class="app-card app-card-soon">
+            <div class="app-card-top">
+              <div class="app-logo-box wave-badge" aria-hidden="true">
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+              </div>
+              <span class="pill pill-soon" data-s18n="apps.a2Status">🎙️ Bientôt disponible</span>
+            </div>
+
+            <h3 data-s18n="apps.a2Title">Modificateur de voix en direct (Appels)</h3>
+            <p class="app-card-desc" data-s18n="apps.a2Desc">Prochaine sortie officielle de Studio RP : une application conçue pour transformer votre voix en temps réel pendant vos appels et échanges vocaux.</p>
+
+            <ul class="app-bullets">
+              <li data-s18n="apps.a2B1">⏳ Traitement vocal en direct pendant l'appel</li>
+              <li data-s18n="apps.a2B2">⏳ Effets de voix modulables &amp; prise en main instantanée</li>
+              <li data-s18n="apps.a2B3">⏳ Finalisation en cours avant publication mobile</li>
+            </ul>
+
+            <div class="app-meta-tags">
+              <span class="pill" data-s18n="apps.a2T1">Android</span>
+              <span class="pill" data-s18n="apps.a2T2">Audio temps réel</span>
+              <span class="pill" data-s18n="apps.a2T3">Appels en direct</span>
+            </div>
+
+            <div class="app-actions">
+              <span class="btn btn-muted btn-sm" data-s18n="apps.a2CtaSoon">⏳ Bientôt sur Google Play</span>
+            </div>
+          </article>
+
+          <article class="app-card app-card-wip">
+            <div class="app-card-top">
+              <div class="app-logo-box wip-badge" aria-hidden="true">🛠️</div>
+              <span class="pill pill-wip" data-s18n="apps.a3Status">⚡ Projets en parallèle</span>
+            </div>
+
+            <h3 data-s18n="apps.a3Title">Prochains jeux &amp; applications</h3>
+            <p class="app-card-desc" data-s18n="apps.a3Desc">D'autres prototypes sont menés en parallèle chez Studio RP : de nouveaux jeux indépendants (mobile &amp; PC/Steam) et des utilitaires du quotidien.</p>
+
+            <ul class="app-bullets">
+              <li data-s18n="apps.a3B1">🛠️ Jeux arcade &amp; expériences courtes originales</li>
+              <li data-s18n="apps.a3B2">🛠️ Outils pratiques optimisés pour Android</li>
+              <li data-s18n="apps.a3B3">🛠️ Ouverture future vers le catalogue PC / Steam</li>
+            </ul>
+
+            <div class="app-meta-tags">
+              <span class="pill" data-s18n="apps.a3T1">Labo Studio RP</span>
+              <span class="pill" data-s18n="apps.a3T2">Mobile &amp; Steam</span>
+            </div>
+
+            <div class="app-actions">
+              <a href="#studio" class="btn btn-ghost btn-sm" data-s18n="apps.a3CtaRoad">🗺️ Voir la feuille de route</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-s18n="features.kicker">Focus • 1er jeu sorti</span>
+          <h2 class="section-title" data-s18n="features.title">Le Bouton Ultime : simple au 1er clic, fou ensuite.</h2>
+          <p class="section-sub" data-s18n="features.sub">Conçu pour une pause de 30 secondes comme pour chasser le Prestige — ultra-léger, fluide et respectueux de ton téléphone.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3 data-s18n="features.c1Title">17 Évolutions &amp; Garde-Robe</h3>
+            <p data-s18n="features.c1Desc">Passe du bouton rouge classique au Trou Noir Absolu, et mixe librement tes skins visuels préférés avec les vrais effets sonores MP3.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🎮</div>
+            <h3 data-s18n="features.c2Title">10 Mini-Défis Express &amp; Boss</h3>
+            <p data-s18n="features.c2Desc">Désamorce des bombes, esquive « Ne touche pas ! », attrape les OVNIs et bats des boss cosmiques en un temps limité.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">☢️</div>
+            <h3 data-s18n="features.c3Title">Prestige dès 5 000 clics</h3>
+            <p data-s18n="features.c3Desc">Déclenche l'Auto-Destruction pour obtenir un Multiplicateur Permanent et conserver tes skins, trophées et ta contribution mondiale.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <h3 data-s18n="features.c4Title">Classement Mondial par Pays</h3>
+            <p data-s18n="features.c4Desc">Chaque clic compte dans la Coupe Hebdomadaire et le classement planétaire en direct sur plus de 175 pays.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3 data-s18n="features.c5Title">33 Trophées, Quêtes &amp; Stats</h3>
+            <p data-s18n="features.c5Desc">Suis ton record de clics/sec (CPS), ton temps de jeu, tes séries quotidiennes et partage ta carte de score en un tap.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3 data-s18n="features.c6Title">100 % Hors-ligne &amp; Privé</h3>
+            <p data-s18n="features.c6Desc">3,6 Mo seulement, polices embarquées, mode HD/ÉCO, aucun compte exigé et zéro collecte de données personnelles.</p>
+          </article>
+        </div>
+
+        <h3 style="text-align:center; font-family:var(--font-display); margin-top:38px; font-size:1.25rem;" data-s18n="features.stagesTitle">Aperçu des métamorphoses</h3>
+        <div class="stages-strip">
+          <div class="stage-pill-card"><div class="emoji">👆</div><div class="name" data-s18n="features.s1">Classique</div><div class="req" data-s18n="features.s1r">0 clic</div></div>
+          <div class="stage-pill-card"><div class="emoji">🐱</div><div class="name" data-s18n="features.s2">Chaton</div><div class="req" data-s18n="features.s2r">50 clics</div></div>
+          <div class="stage-pill-card"><div class="emoji">🦆</div><div class="name" data-s18n="features.s3">Canard</div><div class="req" data-s18n="features.s3r">350 clics</div></div>
+          <div class="stage-pill-card"><div class="emoji">⚙️</div><div class="name" data-s18n="features.s4">Mécanique</div><div class="req" data-s18n="features.s4r">750 clics</div></div>
+          <div class="stage-pill-card"><div class="emoji">🌌</div><div class="name" data-s18n="features.s5">Cosmique</div><div class="req" data-s18n="features.s5r">3 000 clics</div></div>
+          <div class="stage-pill-card"><div class="emoji">🕳️</div><div class="name" data-s18n="features.s6">Trou Noir</div><div class="req" data-s18n="features.s6r">50 000 clics</div></div>
+          <div class="stage-pill-card"><div class="emoji">👑</div><div class="name" data-s18n="features.s7">Admin</div><div class="req" data-s18n="features.s7r">100 000 clics</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="world">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-s18n="world.kicker">Le Bouton Ultime • Serveur en direct</span>
+          <h2 class="section-title" data-s18n="world.title">Un compteur partagé dans le monde entier</h2>
+          <p class="section-sub" data-s18n="world.sub">Lorsque tu joues connecté sur Android, tes clics rejoignent ceux des joueurs de tous les pays en temps réel.</p>
+        </div>
+
+        <div class="world-panel">
+          <div class="world-stats-row">
+            <div class="world-stat-box">
+              <div class="lbl" data-s18n="world.totalLbl">Total mondial enregistré</div>
+              <div class="val" id="worldTotalVal">—</div>
+            </div>
+            <div class="world-stat-box">
+              <div class="lbl" data-s18n="world.weeklyLbl">Coupe hebdomadaire</div>
+              <div class="val" id="worldWeeklyVal">—</div>
+            </div>
+            <div class="world-stat-box">
+              <div class="lbl" data-s18n="world.onlineLbl">Joueurs en direct</div>
+              <div class="val" id="worldOnlineVal">—</div>
+            </div>
+            <div class="world-stat-box">
+              <div class="lbl" data-s18n="world.milestoneLbl">Prochain palier coopératif</div>
+              <div class="val" id="worldNextMilestoneVal">—</div>
+            </div>
+          </div>
+
+          <div class="countries-board" id="worldCountriesBoard"></div>
+          <p class="world-note" id="worldSectionHint"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="studio-card">
+          <div class="studio-body">
+            <span class="section-kicker" data-s18n="studio.kicker">Créateur indépendant français</span>
+            <div class="studio-avatar-wrap" style="margin-bottom: 14px;">
+              <img src="assets/logo-developer.jpg" alt="Studio RP par Paniouz" class="studio-avatar">
+              <div>
+                <h3 data-s18n="studio.title" style="margin-bottom:4px;">Studio RP — par Paniouz</h3>
+                <div class="studio-tags">
+                  <span class="pill" data-s18n="studio.tag1">🇫🇷 Indépendant</span>
+                  <span class="pill" data-s18n="studio.tag2">📱 Google Play</span>
+                  <span class="pill" data-s18n="studio.tag3">🎙️ Outils Audio</span>
+                  <span class="pill" data-s18n="studio.tag4">🎮 Futurs projets Steam</span>
+                </div>
+              </div>
+            </div>
+            <p data-s18n="studio.desc">Studio RP est un studio indépendant fondé par Paniouz en France. Après le lancement de notre premier jeu (Le Bouton Ultime), le studio accélère avec une application de modification de voix en direct pendant les appels et plusieurs autres projets originaux développés en parallèle sur mobile et PC/Steam.</p>
+          </div>
+
+          <div class="changelog-box">
+            <h4 data-s18n="studio.roadTitle">🗺️ Feuille de route Studio RP</h4>
+            <ul class="changelog-list">
+              <li data-s18n-html="studio.road1"><strong>🟢 Sorti maintenant :</strong> <em>Le Bouton Ultime: Button Game</em> (v2.4.0) sur Google Play — 178 pays &amp; 19 526 appareils compatibles.</li>
+              <li data-s18n-html="studio.road2"><strong>🎙️ Prochaine sortie :</strong> <em>Modificateur de voix en direct en appel</em> — application audio temps réel sur Android.</li>
+              <li data-s18n-html="studio.road3"><strong>🛠️ En parallèle :</strong> Nouveaux jeux indés et applications utilitaires pour Google Play et Steam.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand" data-s18n-html="footer.copyHtml">© 2026 <strong>Studio RP — par Paniouz</strong> • Jeux &amp; Applications</div>
+      <div class="footer-links">
+        <a href="./" data-s18n="footer.home">Accueil</a>
+        <a href="#apps" data-s18n="footer.apps">Applications</a>
+        <a href="privacy.html" data-s18n="footer.privacy">Politique de confidentialité</a>
+        <a href="terms.html" data-s18n="footer.terms">Conditions d'utilisation</a>
+        <a href="https://play.google.com/store/apps/details?id=com.studiorp.boutonultime" target="_blank" rel="noopener" data-s18n="footer.playStore">Le Bouton Ultime (Google Play)</a>
+        <a href="https://github.com/paniezromain06-lab/BoutonUltime" target="_blank" rel="noopener" data-s18n="footer.github">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
