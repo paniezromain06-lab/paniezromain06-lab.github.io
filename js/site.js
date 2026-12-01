@@ -7,11 +7,11 @@
 (function () {
   const LANG_STORAGE_KEY = 'bouton_site_lang';
 
-  // Configure httpsProxyBase if you place a TLS reverse proxy / Cloudflare Worker
-  // in front of http://188.245.20.214:3000 so HTTPS visitors get live server stats.
+  // Connect directly to the OVH VPS HTTPS/WSS reverse proxy so both HTTP previews
+  // and HTTPS visitors on paniezromain06-lab.github.io see live world stats.
   const SITE_CONFIG = {
-    httpApiBase: 'http://188.245.20.214:3000',
-    httpsProxyBase: ''
+    httpApiBase: 'https://vps-d35617f3.vps.ovh.net',
+    httpsProxyBase: 'https://vps-d35617f3.vps.ovh.net'
   };
 
   const COPY = {
